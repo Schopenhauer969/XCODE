@@ -1,11 +1,18 @@
 # Xcode Development Guide
 
 <p align="center">
-  <strong>Beginner to Advanced</strong>
+  <strong>Xcode 27.3</strong>
   <br>
-  A Complete Guide to Apple's Development Environment
+  A Complete Guide to Apple's Integrated Development Environment
   <br>
-  Learn • Build • Debug • Test • Distribute
+  Configure • Build • Debug • Profile • Distribute
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Xcode-27.3-147EFB?logo=xcode&logoColor=white" alt="Xcode 27.3">
+  <img src="https://img.shields.io/badge/Swift-6.4.4-orange?logo=swift&logoColor=white" alt="Swift 6.4.4">
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Advanced-blue" alt="Beginner to Advanced">
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License">
 </p>
 
 ---
